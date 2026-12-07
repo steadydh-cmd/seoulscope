@@ -491,7 +491,8 @@
   .steps li:nth-child(2) { border-right: 0; }
   .steps li:nth-child(n+3) { border-top: 1px solid var(--line-dark); margin-top: 0; }
   .price-grid { grid-template-columns: 1fr; }
-  .price-col { border-right: 0; border-bottom: 1px solid var(--line); padding-left: 0 !important; padding-right: 0; }
+  .price-col { border-right: 0; border-bottom: 1px solid var(--line); padding-left: 0 !important; padding-right: 0; padding-bottom: 0; }
+  .price-col li:last-child { border-bottom: 0; }
   .contact-grid { grid-template-columns: 1fr; gap: 40px; }
 }
 
