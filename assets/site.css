@@ -510,7 +510,8 @@
   .hero { padding-top: 54px; }
   .hero-top { margin-bottom: 34px; }
   .hero-top .label:last-child { display: none; }
-  .hero h1 { font-size: 34px; line-height: 1.42; }
+  .hero h1 { font-size: 30px; line-height: 1.45; }
+  .hero h1 em { border-bottom: 0; }
   .hero-sub { font-size: 15.5px; margin-top: 22px; }
   .hero-facts { grid-template-columns: 1fr; margin-top: 34px; }
   .hero-facts div { padding: 14px 0 12px; border-bottom: 1px solid var(--line); }
