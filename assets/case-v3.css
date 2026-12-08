@@ -1,8 +1,21 @@
 @font-face {
   font-family: "Pretendard Case";
-  src: url("./fonts/Pretendard.case.woff2") format("woff2-variations"),
-       url("./fonts/Pretendard.case.woff2") format("woff2");
-  font-weight: 45 920;
+  src: url("./fonts/Pretendard.case-400.woff2") format("woff2");
+  font-weight: 300 520;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard Case";
+  src: url("./fonts/Pretendard.case-600.woff2") format("woff2");
+  font-weight: 521 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard Case";
+  src: url("./fonts/Pretendard.case-800.woff2") format("woff2");
+  font-weight: 701 930;
   font-style: normal;
   font-display: swap;
 }
