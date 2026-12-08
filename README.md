@@ -12,13 +12,14 @@ GitHub Pages로 배포되며, 숨고 채팅과 메일에서 링크 하나로 보
 index.html            메인 포트폴리오 (Hero → 작업 인덱스 → Case 01~04 → 진행 방식 → 가격 → 문의)
 case/food.html        식품·음료 상세페이지 시안 (들녘 · 설향 딸기 500g)
 case/beauty.html      뷰티·스킨케어 상세페이지 시안 (서리 · 레티날 0.1% 앰플)
-case/fashion.html     패션·어패럴 상세페이지 시안 (노을 · 울 80 맥 코트)
-case/b2b.html         B2B·SaaS 랜딩 시안 (더하기 · 경비 정리)
+case/fashion.html     패션·어패럴 상세페이지 시안 (노을 · 폭닥 울 캐시미어 니트)
+case/brand.html       브랜드·구독 랜딩 시안 (모닝슬로우 · 홈카페 정기구독)
 assets/base.css       토큰·타이포·리빌 등 공통 스타일
 assets/site.css       메인 페이지 스타일
 assets/case.css       상세페이지 시안 스타일 (카테고리별 팔레트 변수 포함)
+assets/case-v3.css    Case 03·04 큰 글씨 카드형 시안 스타일 (1080px 기준)
 assets/site.js        스크롤 리빌, 시안 전체 화면(모달)
-assets/img/           실사 사진 (Pexels 무료 라이선스, 800/1600px 두 벌)
+assets/img/           사진 (01·02는 Pexels 무료 라이선스, 03·04는 시안용 AI 생성 이미지)
 assets/fonts/         Pretendard·Noto Serif KR 서브셋 (woff2)
 ```
 
@@ -58,3 +59,10 @@ pyftsubset PretendardVariable.woff2 \
   --layout-features='kern,liga,calt,tnum,ccmp,locl,mark,mkmk' \
   --output-file=assets/fonts/Pretendard.subset.woff2
 ```
+
+## Case 03·04 (2026.12 리뉴얼)
+
+- 1080×1350(4:5) 카드형 시안. 본문 29px·헤드라인 68~76px 기준으로 폰에서도 크게 읽히게 만들었습니다.
+- Case 03 패션: 크림(#FAF8F5) 바탕, 큰 화보 컷 + 두께·핏·촉감 3포인트. 사진은 시안용 AI 생성 이미지입니다.
+- Case 04 랜딩: 화이트 + 미스트(#F4F6F9) + 코랄(#FF6B4A). 검정 배경과 고대비를 쓰지 않습니다.
+- 숨고 업로드용 이미지: `_shots/c-fashion-v3.png|jpg`, `_shots/c-brand-v3.png|jpg` (1080×1350)

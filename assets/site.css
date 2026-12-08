@@ -221,6 +221,8 @@
 .case-beauty { background: var(--beauty-bg); }
 .case-fashion { background: var(--fashion-bg); }
 .case-b2b { background: var(--b2b-bg); }
+.case-brandcase { background: #ffffff; }
+.case-brandcase .case-top { border-color: #ff6b4a; }
 .case > .wrap { padding-top: 0; }
 .case-top {
   display: flex;
