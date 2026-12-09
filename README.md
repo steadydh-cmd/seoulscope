@@ -40,6 +40,26 @@ Pexels 무료 라이선스 사진 14장을 내려받아 800/1600px로 리사이�
 (Ani Coloca, Gizem Gökce, elif tekkaya, freestocks.org, Kiersten Williams, Shiny Diamond,
 Alesia Kozik, kaboompics, cottonbro studio, J-Scott Photography, Tima Miroshnichenko, RDNE Stock project)
 
+
+## 소상공인 업종별 랜딩 4종 (2026.12.09)
+
+예약·상담이 목적인 동네 가게를 위한 별도 라인업입니다. `index.html`의 `#sb` 섹션에서 네 곳으로 이어집니다.
+
+```
+sb/clinic.html        내과의원 — 진료시간표·진료과목·의료진, 네이버·카카오 예약 동선
+sb/academy.html       수학학원 — 반 편성표·4주 커리큘럼·성적 사례, 무료 진단 상담 폼
+sb/interior.html      인테리어 — 시공 사례 갤러리·평형별 예상 견적, 견적 문의 폼
+sb/pilates.html       필라테스 — 프로그램·시간표·가격표, 체험 예약 폼
+sb/sb.css             업종별 색·타이포 토큰 (body의 t-clinic / t-academy / t-interior / t-pilates)
+sb/sb.js              예약·견적 폼 검사와 접수 확인, 시안 안내 모달
+sb/fonts/             Pretendard·Noto Serif KR 서브셋 (woff2, 549자)
+sb/img/               Pexels 무료 라이선스 사진 + index 카드용 표지 4장
+```
+
+- 폼은 실제로 검사·확인 화면까지 동작하지만 서버 전송은 없습니다. 제작 시 업체 예약 시스템(네이버 예약·카카오 채널·알림톡)으로 연결합니다.
+- 모든 시안은 가상 업체이며, 상단 띠와 하단 고지에 포트폴리오 시안임을 적었습니다.
+- 모바일 390px에서 가로 스크롤이 생기지 않는지 확인했습니다.
+
 ## 주의
 
 이 페이지의 브랜드·상품·가격·후기·수치는 **포트폴리오용 가상 시안**입니다. 실제 판매 페이지가 아니며,
