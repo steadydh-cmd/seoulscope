@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이안내과의원 · 평촌 내과·내시경·건강검진 (포트폴리오 시안)</title>
+<meta name="description" content="평촌 이안내과의원 홈페이지 시안. 진료시간, 진료과목, 의료진, 네이버·카카오 예약 동선을 담았습니다. 서울스코프 제작 포트폴리오입니다.">
+<meta property="og:title" content="이안내과의원 · 내과·내시경·건강검진 랜딩 시안">
+<meta property="og:description" content="진료시간표와 예약 동선까지 한 페이지에 담은 동네 의원 홈페이지 시안.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://steadydh-cmd.github.io/seoulscope/sb/img/clinic-reception-800.jpg">
+<link rel="stylesheet" href="sb.css">
+</head>
+<body class="t-clinic">
+<a class="skip" href="#main">본문으로</a>
+
+<div class="ribbon">
+  <div class="wrap">
+    <span><b>포트폴리오 시안</b> · 가상의 의료기관으로 제작했습니다. 실제 진료·예약은 이루어지지 않습니다.</span>
+    <a href="../index.html#sb">서울스코프 작업 보기 →</a>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark">이안내과의원</span>
+      <span class="mark-en">IAn Clinic</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#hours">진료시간</a>
+      <a href="#treat">진료과목</a>
+      <a href="#doctor">의료진</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+    <span class="hdr-tel">031-000-0000</span>
+    <a class="btn btn--sm" href="#book">예약하기</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 히어로 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">내과 · 소화기내시경 · 건강검진</span>
+        <h1 style="margin-top:16px">열이 나는 날,<br>가장 먼저 <em>떠오르는</em> 병원</h1>
+        <p class="hero-sub">
+          감기와 장염부터 고혈압·당뇨 관리, 위·대장내시경과 국가검진까지 한 곳에서 봅니다.
+          예약 없이 오셔도 진료는 가능하고, 네이버·카카오로 시간을 잡아 두시면 대기 없이 바로 진료실로 안내합니다.
+        </p>
+        <dl class="hero-facts">
+          <div><dt>평일</dt><dd>09:00 – 18:30</dd></div>
+          <div><dt>토요일</dt><dd>09:00 – 13:00</dd></div>
+          <div><dt>점심시간</dt><dd>13:00 – 14:00</dd></div>
+        </dl>
+        <div class="hero-actions">
+          <a class="btn" href="#book">예약하기</a>
+          <a class="btn btn--line" href="tel:0310000000">031-000-0000</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="img/clinic-reception-800.jpg" srcset="img/clinic-reception-800.jpg 800w, img/clinic-reception-1600.jpg 1600w"
+             sizes="(max-width: 820px) 100vw, 42vw" alt="이안내과의원 2층 접수·대기 공간" width="800" height="1198">
+        <figcaption class="cap"><span>2층 접수 데스크</span><span>평촌</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 진료시간 -->
+  <section class="sec sec--paper2" id="hours">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Hours</span>
+          <h2>진료시간</h2>
+        </div>
+        <p class="aside">접수는 진료 종료 30분 전에 마감합니다. 내시경과 검진은 예약제로 오전에 진행합니다.</p>
+      </div>
+
+      <div class="tbl-wrap" style="margin-top:34px">
+        <table class="tbl tbl--min">
+          <caption>2026년 12월 기준 · 공휴일 진료는 네이버 예약 공지에서 안내합니다.</caption>
+          <thead>
+            <tr>
+              <th scope="col">요일</th>
+              <th scope="col">진료</th>
+              <th scope="col">접수 마감</th>
+              <th scope="col">점심시간</th>
+              <th scope="col">비고</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">월 · 화 · 목 · 금</th>
+              <td class="em">09:00 – 18:30</td>
+              <td>18:00</td>
+              <td>13:00 – 14:00</td>
+              <td>내시경 09:00 – 12:00</td>
+            </tr>
+            <tr>
+              <th scope="row">수요일</th>
+              <td class="em">09:00 – 13:00</td>
+              <td>12:30</td>
+              <td>없음</td>
+              <td>오후 진료 없음</td>
+            </tr>
+            <tr>
+              <th scope="row">토요일</th>
+              <td class="em">09:00 – 13:00</td>
+              <td>12:30</td>
+              <td>없음</td>
+              <td>예약 환자 우선</td>
+            </tr>
+            <tr class="is-rest">
+              <th scope="row">일요일 · 공휴일</th>
+              <td>휴진</td>
+              <td>–</td>
+              <td>–</td>
+              <td>응급 시 119 또는 가까운 응급실</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="dl-list" style="margin-top:34px">
+        <div>
+          <dt>검사 결과</dt>
+          <dd>혈액·소변 검사는 당일 오후 5시 이후, 조직검사는 5~7일 뒤 문자로 안내드립니다. 결과 설명이 필요하시면 진료실로 다시 오시면 됩니다.</dd>
+        </div>
+        <div>
+          <dt>예약 없이 오시면</dt>
+          <dd>오전 10시~11시, 오후 4시~5시가 가장 붐빕니다. 네이버 예약 화면에서 시간대별 잔여 인원을 확인하실 수 있습니다.</dd>
+        </div>
+        <div>
+          <dt>수면내시경</dt>
+          <dd>검사 전날 밤 9시 이후 금식, 당일 보호자 동반이 필요합니다. 혈압·당뇨 약은 복용 방법을 미리 안내드립니다.</dd>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 진료과목 -->
+  <section class="sec" id="treat">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Treatment</span>
+          <h2>진료과목</h2>
+        </div>
+        <p class="aside">증상이 애매할 때는 접수처에 말씀만 하세요. 필요한 검사와 진료과를 먼저 정해 드립니다.</p>
+      </div>
+
+      <div class="acc" style="margin-top:34px">
+        <details open>
+          <summary><span><span class="no">01</span>감기 · 호흡기</span><span class="plus"></span></summary>
+          <div class="acc-body">
+            <p>기침이 2주를 넘거나 열이 3일 이상 내려가지 않으면 단순 감기로 보지 않습니다. 흉부 엑스레이와 혈액검사를 같은 층에서 바로 진행합니다.</p>
+            <p class="meta">진료 10~15분 · 엑스레이 5분 · 결과 당일</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="no">02</span>만성질환 관리</span><span class="plus"></span></summary>
+          <div class="acc-body">
+            <p>고혈압, 당뇨, 고지혈증은 3개월 단위로 검사하고 처방합니다. 약을 바꿀 때는 이전 2회 검사 수치를 함께 보고 조정합니다.</p>
+            <p class="meta">혈액검사 8종 · 처방 90일 · 문자로 결과 안내</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="no">03</span>위 · 대장내시경</span><span class="plus"></span></summary>
+          <div class="acc-body">
+            <p>수면과 비수면 모두 가능합니다. 장정결제는 검사 3일 전에 미리 받아 가시고, 전날 식이 안내문을 함께 드립니다.</p>
+            <p class="meta">예약제 · 오전만 · 보호자 동반(수면)</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="no">04</span>건강검진</span><span class="plus"></span></summary>
+          <div class="acc-body">
+            <p>국가검진(위·대장·간·유방·자궁경부)과 일반검진을 모두 받습니다. 회사 검진은 사전에 검진 항목을 확인해 주세요.</p>
+            <p class="meta">예약제 · 결과 7일 · 회사 제출용 서류 발급</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="no">05</span>예방접종</span><span class="plus"></span></summary>
+          <div class="acc-body">
+            <p>독감, 대상포진, 폐렴구균, A·B형 간염을 접종합니다. 접종 후 30분은 대기실에서 상태를 확인합니다.</p>
+            <p class="meta">당일 접종 가능 · 예진표 작성 5분</p>
+          </div>
+        </details>
+        <details>
+          <summary><span><span class="no">06</span>채혈 · 수액</span><span class="plus"></span></summary>
+          <div class="acc-body">
+            <p>탈수나 식중독으로 기운이 없을 때 수액을 놓습니다. 1시간 내외로 앉아서 받으실 수 있고, 보호자 없이 오셔도 됩니다.</p>
+            <p class="meta">20~60분 · 당일 진료 후 진행</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 의료진 -->
+  <section class="sec sec--paper2" id="doctor">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Doctor</span>
+          <h2>의료진</h2>
+        </div>
+        <p class="aside">검사 결과를 읽어 드리는 데서 끝내지 않고, 다음 검사 시기와 생활 습관까지 진료실에서 함께 정합니다.</p>
+      </div>
+
+      <div class="person" style="margin-top:38px">
+        <figure>
+          <img src="img/clinic-doctor-800.jpg" srcset="img/clinic-doctor-800.jpg 800w, img/clinic-doctor-1600.jpg 1600w"
+               sizes="(max-width: 820px) 100vw, 300px" alt="이안내과의원 김도현 원장" width="800" height="1200">
+          <figcaption>대표원장 김도현</figcaption>
+        </figure>
+        <div>
+          <h3>김도현</h3>
+          <p class="role">내과 전문의 · 소화기내시경 세부전문의</p>
+          <ul class="career">
+            <li>의과대학 졸업, 내과 전문의</li>
+            <li>대학병원 소화기내과 전공의 수료</li>
+            <li>대한소화기내시경학회 정회원</li>
+            <li>대한내과학회 정회원</li>
+          </ul>
+          <p class="note">
+            “내시경 결과지를 드리고 나서 늘 같은 말을 합니다. 다음 검사는 언제인지, 오늘부터 무엇을 바꾸면 되는지.
+            환자분이 집에 가서 기억하실 수 있는 한두 가지만 남기려고 합니다.”
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <img src="img/clinic-hall-1600.jpg" alt="2층 진료실로 이어지는 복도" loading="lazy" width="1600" height="2400">
+    <div class="band-cap">
+      <div class="wrap">
+        <p>접수 데스크에서 진료실, 검사실까지 같은 층에서 이어집니다. 휠체어와 유모차가 지나갈 수 있도록 복도 폭을 넓혔습니다.</p>
+        <span>2F · Clinic floor</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 예약 -->
+  <section class="sec" id="book">
+    <div class="wrap book">
+      <div class="book-intro">
+        <span class="kicker">Booking</span>
+        <h2>기다리지 않으려면,<br>시간을 잡아 두세요</h2>
+        <p>
+          네이버 예약과 카카오톡 채널로 오늘 오후 시간까지 잡을 수 있습니다.
+          예약이 어려우시면 아래에 연락처를 남겨 주세요. 접수처에서 30분 안에 전화드립니다. 진료 중에는 조금 늦어질 수 있습니다.
+        </p>
+        <div class="book-ch">
+          <a href="#" data-demo data-demo-title="네이버 예약으로 연결됩니다"
+             data-demo-body="실제 제작 시 이 버튼은 업체의 네이버 예약 페이지로 연결됩니다. 네이버 플레이스·예약 연동은 업체 계정으로 등록하며, 시간대별 잔여 인원이 그대로 표시됩니다.">
+            <span><span class="k">네이버 예약</span><br><span class="v" style="font-weight:500;color:var(--muted);font-size:13px">오늘·내일 시간대 선택</span></span>
+            <span class="v">바로 예약 →</span>
+          </a>
+          <a href="#" data-demo data-demo-title="카카오톡 채널로 연결됩니다"
+             data-demo-body="실제 제작 시 카카오톡 채널 ‘이안내과의원’으로 연결됩니다. 채널에서는 예약 확인과 검사 안내를 받으실 수 있습니다.">
+            <span><span class="k">카카오톡 채널</span><br><span class="v" style="font-weight:500;color:var(--muted);font-size:13px">@이안내과의원</span></span>
+            <span class="v">채널 열기 →</span>
+          </a>
+          <a href="tel:0310000000">
+            <span><span class="k">전화</span><br><span class="v" style="font-weight:500;color:var(--muted);font-size:13px">진료시간 내 통화</span></span>
+            <span class="v">031-000-0000</span>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <form class="form" id="book-form" data-demo-form novalidate>
+          <h3>전화 상담 신청</h3>
+          <p class="hint">연락처와 시간대만 적어 주시면 접수처에서 전화드립니다.</p>
+
+          <div class="f-row" style="margin-top:20px">
+            <label class="field">
+              <span class="lb">이름 <i>*</i></span>
+              <input type="text" name="name" data-label="이름" required autocomplete="name" placeholder="홍길동">
+              <span class="err"></span>
+            </label>
+            <label class="field">
+              <span class="lb">연락처 <i>*</i></span>
+              <input type="tel" name="tel" data-label="연락처" required autocomplete="tel" placeholder="010-0000-0000">
+              <span class="err"></span>
+            </label>
+          </div>
+
+          <label class="field" style="margin-top:14px">
+            <span class="lb">전화받기 편한 시간 <i>*</i></span>
+            <select name="time" data-label="희망 시간" required>
+              <option value="">선택해 주세요</option>
+              <option>오늘 오후 (14:00 – 18:00)</option>
+              <option>내일 오전 (09:00 – 12:00)</option>
+              <option>내일 오후 (14:00 – 18:00)</option>
+              <option>이번 주 중 아무 때나</option>
+            </select>
+            <span class="err"></span>
+          </label>
+
+          <label class="field" style="margin-top:14px">
+            <span class="lb">문의 내용</span>
+            <textarea name="memo" data-label="문의 내용" rows="3" placeholder="예) 기침이 2주째 계속되고 있습니다. 내시경 예약 가능한지 궁금합니다."></textarea>
+          </label>
+
+          <label class="check">
+            <input type="checkbox" name="agree" required>
+            <span>상담을 위한 이름·연락처 수집에 동의합니다. <button type="button" data-demo
+              data-demo-title="개인정보 수집·이용 안내"
+              data-demo-body="수집 항목: 이름, 연락처, 문의 내용 / 목적: 전화 상담 및 예약 안내 / 보유 기간: 상담 완료 후 3개월. 실제 제작 시 업체의 개인정보 처리방침으로 연결됩니다.">내용 보기</button></span>
+          </label>
+          <span class="err" style="margin-top:6px;display:block;font-size:12px;color:#b4472f" data-agree-err></span>
+
+          <button class="btn submit" type="submit">상담 신청하기</button>
+          <p class="form-foot">이 페이지는 포트폴리오 시안입니다. 신청 내용은 실제로 전송되지 않습니다.</p>
+        </form>
+
+        <div class="confirm" aria-live="polite">
+          <p class="ok">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="var(--accent)" stroke-width="1.4"/><path d="M6 10.4l2.6 2.6L14 7.6" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            상담 신청이 접수되었습니다
+          </p>
+          <p style="margin-top:8px;font-size:14px;color:var(--ink-soft)">접수처에서 30분 안에 전화드립니다. 진료 중에는 순서대로 연락드립니다.</p>
+          <dl class="summary" data-rows></dl>
+          <p class="demo-note">시안용 화면입니다. 실제로는 접수되지 않으며, 제작 시 업체 예약 시스템이나 문자 알림으로 연결됩니다.</p>
+          <button class="btn btn--line btn--sm again" type="button" data-again>다시 작성하기</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 오시는 길 -->
+  <section class="sec sec--paper2" id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Visit</span>
+          <h2>오시는 길</h2>
+        </div>
+        <p class="aside">주차 공간이 넉넉하지 않습니다. 대중교통 이용을 권해 드립니다.</p>
+      </div>
+
+      <div class="visit" style="margin-top:34px">
+        <div class="visit-map" role="img" aria-label="이안내과의원 위치 약도">
+          <svg class="map-svg" viewBox="0 0 420 315" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="420" height="315" fill="#eeece6"/>
+            <g fill="#e3e0d8">
+              <rect x="18" y="16" width="112" height="74"/><rect x="146" y="16" width="86" height="74"/>
+              <rect x="18" y="112" width="112" height="58"/><rect x="146" y="112" width="86" height="58"/>
+              <rect x="18" y="192" width="112" height="102"/><rect x="146" y="192" width="86" height="102"/>
+              <rect x="258" y="16" width="144" height="74"/><rect x="258" y="112" width="144" height="58"/>
+              <rect x="258" y="192" width="144" height="102"/>
+            </g>
+            <g stroke="#fbfaf7" stroke-width="14" fill="none">
+              <path d="M0 96 H420"/><path d="M0 180 H420"/>
+              <path d="M136 0 V315"/><path d="M240 0 V315"/>
+            </g>
+            <g stroke="#dcd8cf" stroke-width="1" fill="none">
+              <path d="M0 96 H420"/><path d="M0 180 H420"/>
+              <path d="M136 0 V315"/><path d="M240 0 V315"/>
+            </g>
+            <g fill="#8d877d" font-family="Pretendard, sans-serif" font-size="9" letter-spacing="1">
+              <text x="300" y="91">평촌대로</text>
+              <text x="248" y="278" transform="rotate(90 248 278)">중앙로</text>
+            </g>
+          </svg>
+          <div class="pin"><span class="dot"></span><span class="lbl">이안내과의원 · 2층</span></div>
+          <span class="dm">약도 · 실제 제작 시 네이버 지도로 연결</span>
+        </div>
+        <div>
+          <dl class="dl-list">
+            <div><dt>주소</dt><dd>경기도 안양시 동안구 평촌대로 000, 2층 <span style="color:var(--muted)">(시안용 가상 주소)</span></dd></div>
+            <div><dt>지하철</dt><dd>범계역 3번 출구에서 도보 4분, 건물 1층 약국 옆 출입구</dd></div>
+            <div><dt>버스</dt><dd>평촌역·범계역 방면 5개 노선 정류장에서 도보 2분</dd></div>
+            <div><dt>주차</dt><dd>건물 뒤편 2대, 진료 확인 시 1시간 무료</dd></div>
+            <div><dt>전화</dt><dd>031-000-0000</dd></div>
+          </dl>
+          <p style="margin-top:20px;font-size:13px;color:var(--muted);line-height:1.8">
+            야간이나 공휴일에 응급 증상이 있으면 119에 연락하시거나 가까운 응급실을 이용해 주세요.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="fm">이안내과의원</p>
+        <p class="addr">
+          경기도 안양시 동안구 평촌대로 000, 2층 · 대표전화 031-000-0000<br>
+          대표자 김도현 · 사업자등록번호 000-00-00000 · 요양기관번호 00000000
+        </p>
+      </div>
+      <div class="foot-links">
+        <a href="#hours">진료시간</a>
+        <a href="#treat">진료과목</a>
+        <a href="#book">예약</a>
+        <a href="#visit">오시는 길</a>
+        <a href="../index.html#sb">서울스코프</a>
+      </div>
+    </div>
+    <p class="foot-note">
+      <b>이 페이지는 서울스코프가 제작한 포트폴리오 시안입니다.</b> 이안내과의원은 가상의 의료기관이며 실제 진료·예약이 이루어지지 않습니다.
+      진료시간·의료진·주소·연락처는 모두 예시로 작성했습니다. 사진은 Pexels 무료 라이선스 이미지를 사용했습니다.
+    </p>
+  </div>
+</footer>
+
+<div class="m-bar">
+  <a class="tel" href="tel:0310000000">전화<b>031-000-0000</b></a>
+  <a class="btn" href="#book">예약하기</a>
+</div>
+
+<dialog id="demo-dialog" style="max-width:520px;padding:0;border:1px solid #d8dcd6;border-radius:2px;background:#fff;color:#16221e">
+  <div style="padding:24px 26px 22px">
+    <p data-demo-title style="font-size:16px;font-weight:600"></p>
+    <p data-demo-body style="margin-top:10px;font-size:14px;line-height:1.8;color:#3a4540"></p>
+    <div style="margin-top:20px;text-align:right">
+      <button type="button" data-close class="btn btn--sm">확인</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="sb.js"></script>
+</body>
+</html>
