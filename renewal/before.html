@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>리뉴얼 전 예시 — 서리 레티날 앰플 상세페이지 · 서울스코프</title>
+<meta name="description" content="상세페이지 리뉴얼 전 상태를 재현한 예시 페이지. 스크롤을 내려 무엇이 읽히지 않는지 확인해 보세요.">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+  body { background: #e9e6e1; }
+  .bar {
+    position: sticky; top: 0; z-index: 5;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    padding: 10px 16px; background: #1a1a1a; color: #fff; font-size: 12px; letter-spacing: -0.01em;
+  }
+  .bar a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+  .bar span { color: rgba(255,255,255,.62); }
+
+  .page { max-width: 430px; margin: 0 auto; background: #fff; }
+
+  /* --- 셀러가 미리캔버스로 만든 흔한 상세페이지를 재현: 단색 띠, 작은 글씨, 배지 남발 --- */
+  .strip { background: #f3f3f3; border-bottom: 1px solid #ddd; padding: 7px 12px; font-size: 11px; color: #555; display: flex; justify-content: space-between; }
+  .titlebox { padding: 14px 12px 10px; border-bottom: 1px solid #e8e8e8; }
+  .titlebox .brand { font-size: 12px; color: #888; }
+  .titlebox h1 { font-size: 15px; line-height: 1.45; font-weight: 600; color: #222; letter-spacing: -0.02em; margin-top: 4px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 8px; }
+  .badges span { font-size: 10px; color: #fff; background: #e23b3b; padding: 2px 6px; }
+  .badges span:nth-child(2n) { background: #f08a00; }
+  .badges span:nth-child(3n) { background: #2f6fd0; }
+  .pricebox { padding: 10px 12px; font-size: 12px; color: #444; border-bottom: 1px solid #e8e8e8; }
+  .pricebox b { font-size: 16px; color: #111; }
+  .pricebox .gray { color: #999; text-decoration: line-through; }
+
+  .notice { margin: 10px 12px; border: 1px solid #ddd; background: #fbfbfb; padding: 10px; font-size: 9.5px; line-height: 1.55; color: #666; }
+  .notice b { display: block; margin-bottom: 4px; color: #444; font-size: 10px; }
+  .notice table { width: 100%; border-collapse: collapse; }
+  .notice th, .notice td { border: 1px solid #e4e4e4; padding: 3px 4px; text-align: left; font-weight: 400; vertical-align: top; }
+
+  .imgsec { position: relative; }
+  .imgsec img { width: 100%; display: block; filter: saturate(.92) contrast(.94); }
+  .imgsec .cap { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; color: #fff; font-size: 13px; font-weight: 600; text-shadow: 0 1px 6px rgba(0,0,0,.55); }
+
+  .stamp { margin: 0 12px 8px; padding: 6px 8px; background: #fff5cc; border: 1px solid #f0d97a; font-size: 10px; color: #8a6d00; text-align: center; }
+
+  .textwall { padding: 12px; font-size: 10.5px; line-height: 1.62; color: #6a6a6a; letter-spacing: -0.01em; }
+  .textwall h2 { font-size: 12px; color: #333; margin: 10px 0 3px; font-weight: 600; }
+  .textwall p { margin: 0 0 6px; }
+
+  .ingred { margin: 0 12px 12px; }
+  .ingred table { width: 100%; border-collapse: collapse; font-size: 8.5px; color: #666; }
+  .ingred th, .ingred td { border: 1px solid #e6e6e6; padding: 2px 3px; text-align: left; font-weight: 400; }
+  .ingred caption { font-size: 9px; color: #888; text-align: left; padding-bottom: 3px; }
+
+  .footask { padding: 14px 12px 22px; border-top: 1px solid #e8e8e8; font-size: 11px; color: #777; text-align: center; }
+  .footask .kakao { display: inline-block; margin-top: 6px; padding: 8px 14px; background: #fee500; color: #3c1e1e; font-size: 11px; font-weight: 600; }
+  .footask p { font-size: 9px; color: #999; margin-top: 10px; line-height: 1.6; }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <a href="./index.html">← 상세페이지 리뉴얼</a>
+  <span>리뉴얼 전 예시 · 가상 브랜드</span>
+</div>
+
+<div class="page">
+
+  <div class="strip">
+    <span>서리 공식스토어</span>
+    <span>오늘출발 · 무료배송</span>
+  </div>
+
+  <div class="titlebox">
+    <p class="brand">서리 SEORI</p>
+    <h1>[서리] 레티날 0.1% 나이트 앰플 30ml 주름개선 미백 기능성 화장품 저자극 수분 보습 안티에이징 탄력 케어 여성 남성 선물 1+1 이벤트</h1>
+    <div class="badges">
+      <span>★특가★</span><span>1+1</span><span>오늘만</span><span>무료배송</span><span>당일출고</span><span>적립금</span><span>카톡문의</span><span>재구매율1위</span>
+    </div>
+  </div>
+
+  <div class="pricebox">
+    <span class="gray">52,000원</span> → <b>46,000원</b> <span style="color:#999">(12%)</span>
+    <div style="margin-top:4px;color:#888;font-size:10.5px">30ml / 스포이드형 / 전성분 하단표시</div>
+  </div>
+
+  <div class="notice">
+    <b>배송·교환·반품 안내</b>
+    <table>
+      <tr><th>배송</th><td>평일 14시 이전 결제 시 당일 출고, 도서산간 추가 3,000원</td></tr>
+      <tr><th>교환</th><td>수령 후 7일 이내, 개봉 시 불가, 왕복 배송비 6,000원</td></tr>
+      <tr><th>반품</th><td>상품 하자 시 판매자 부담, 단순 변심 시 구매자 부담</td></tr>
+      <tr><th>고지</th><td>화장품법에 따른 전성분·사용기한·제조업자 정보는 본문 하단 참조</td></tr>
+    </table>
+  </div>
+
+  <div class="stamp">화장품법 준수 · 기능성 화장품 심사 완료 · 특허 출원</div>
+
+  <div class="imgsec">
+    <img src="../assets/img/beauty-cover-800.jpg" alt="앰플 제형 클로즈업">
+    <p class="cap">피부 본연의 힘을 되찾다</p>
+  </div>
+
+  <div class="textwall">
+    <h2>브랜드 소개</h2>
+    <p>서리는 2019년 설립된 코스메틱 브랜드로 피부 본연의 힘을 믿습니다. 수많은 실험과 임상을 거쳐 완성된 레티날 0.1% 나이트 앰플은 피부 자극은 낮추고 효과는 높인 제품입니다. 좋은 원료만을 고집하며 매일 아침 거울 앞에서 느끼는 변화를 약속드립니다. 피부 고민이 있으시다면 지금 시작해 보세요. 고객님들의 재구매율이 1위인 만큼 믿고 사용하실 수 있습니다.</p>
+    <h2>원료 이야기</h2>
+    <p>레티날은 레티노산으로 전환되어 피부 속에서 작용하는 성분으로 레티놀보다 빠르게 작용하며, 나이아신아마이드와 세라마이드NP, 판테놀을 함께 배합하여 자극을 줄이고 보습을 더했습니다. 미백과 주름개선 2중 기능성 화장품으로 사용감이 산뜻하고 흡수가 빠르며 끈적임이 없습니다. 향료와 색소, 에탄올은 첨가하지 않아 민감한 피부도 부담 없이 사용하실 수 있습니다.</p>
+    <h2>임상 결과</h2>
+    <p>피부 자극 테스트를 완료하였으며 4주 사용 후 피부결이 개선되었다는 설문 결과를 얻었습니다. 다만 개인 피부 타입에 따라 차이가 있을 수 있습니다. 임신 중이거나 수유 중인 고객님께서는 사용 전 전문의와 상담하시기 바랍니다.</p>
+    <h2>사용 방법</h2>
+    <p>세안 후 스킨케어 마지막 단계에서 적당량을 덜어 얼굴 전체에 골고루 펴 바릅니다. 자외선 차단제를 함께 사용하시면 더욱 좋습니다. 개봉 후 6개월 이내에 사용하시고 서늘한 곳에 보관하십시오. 어린이의 손이 닿지 않는 곳에 보관하세요.</p>
+    <h2>주의 사항</h2>
+    <p>사용 중 붉은 반점, 부어오름, 가려움 등의 이상 증상이 나타나면 사용을 중지하고 전문의와 상담하십시오. 상처가 있는 부위에는 사용하지 마십시오. 눈에 들어갔을 경우 즉시 물로 씻어내십시오.</p>
+  </div>
+
+  <div class="ingred">
+    <table>
+      <caption>전성분 (함량순)</caption>
+      <tr><td>정제수, 글리세린, 카프릴릭/카프릭트리글리세리드, 나이아신아마이드, 프로판다이올, 세라마이드NP, 판테놀, 레티날, 토코페롤, 카보머, 트로메타민, 부틸렌글라이콜, 1,2-헥산다이올, 알란토인, 마데카소사이드, 하이알루로닉애씨드, 소듐하이알루로네이트, 베타글루칸, 아데노신, 디소듐이디티에이</td></tr>
+    <tr><td>제조업자: (주)서리코스메틱 / 제조국: 대한민국 / 사용기한: 제조일로부터 24개월</td></tr>
+  </table>
+  </div>
+
+  <div class="footask">
+    문의는 카카오톡 채널로 부탁드립니다
+    <div class="kakao">카카오톡 @서리 문의하기</div>
+    <p>본 페이지는 서울스코프의 포트폴리오용 예시입니다. 브랜드·수치·문구는 시안용 가상 정보이며 실제 판매 페이지가 아닙니다. 사진: Pexels 무료 라이선스.</p>
+  </div>
+
+</div>
+</body>
+</html>
