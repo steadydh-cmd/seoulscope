@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상세페이지 금지어 검사기 — 식품·화장품·의료기기 광고 문구 무료 점검 | 서울스코프</title>
+<meta name="description" content="상세페이지 문구를 붙여넣으면 식품표시광고법·화장품법·의료기기법 기준으로 위험 표현을 찾아 대체 문구까지 제안합니다. 2026.11.27 AI 가짜 전문가 광고 규제 반영, 무료·회원가입 없음.">
+<meta property="og:title" content="상세페이지 금지어 검사기 — 서울스코프">
+<meta property="og:description" content="붙여넣으면 바로 검사. 질병 효능 표방, 최상급·100%, 체험기, AI 가짜 전문가까지 300여 개 규칙으로 점검합니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://steadydh-cmd.github.io/seoulscope/check/">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://steadydh-cmd.github.io/seoulscope/check/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Crect x='.5' y='.5' width='31' height='31' fill='none' stroke='%2314181d'/%3E%3Ctext x='16' y='21' font-family='Georgia,serif' font-size='11' letter-spacing='1' text-anchor='middle' fill='%2314181d'%3ESS%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/Pretendard.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261211a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "상세페이지 금지어 검사기",
+  "url": "https://steadydh-cmd.github.io/seoulscope/check/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "description": "식품·건강기능식품, 화장품, 의료기기·생활용품 상세페이지 문구를 식약처 표시·광고 기준으로 점검하고 대체 문구를 제안하는 무료 도구.",
+  "provider": { "@type": "Organization", "name": "서울스코프" }
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../">
+      <span class="brand-name">서울스코프</span>
+      <span class="brand-sub">SEOUL&nbsp;SCOPE</span>
+    </a>
+    <nav class="nav">
+      <a href="../renewal/">리뉴얼 사례</a>
+      <a href="#criteria">검사 기준</a>
+      <a class="nav-cta" href="https://kmong.com/gig/898294" target="_blank" rel="noopener">진단·제작 의뢰</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-top">
+      <span class="eyebrow">상세페이지 문구 사전점검 · 무료</span>
+      <span class="free-badge">회원가입 없음</span>
+    </div>
+    <h1>올리기 전에, <em>걸리는 문장</em>부터 찾습니다.</h1>
+    <p class="lede">
+      상세페이지 문구를 붙여넣으면 식품표시광고법·화장품법·의료기기법 기준으로 위험한 표현을 짚고,
+      같은 뜻의 안전한 문장으로 바꿔 드립니다. 2026년 11월 27일 시행된 AI 가짜 전문가 광고 규제와
+      12월 10일 시행된 의료기기법 시행규칙까지 반영했습니다.
+    </p>
+    <ul class="meta-row">
+      <li><b>2026.11.27</b> 식품·화장품 AI 전문가 규제 반영</li>
+      <li><b>2026.12.10</b> 의료기기법 시행규칙 반영</li>
+      <li><b>0원</b> 문구는 서버로 전송되지 않습니다</li>
+    </ul>
+  </section>
+
+  <section class="tool wrap" aria-label="금지어 검사기">
+    <!-- 입력 -->
+    <div class="panel input-panel">
+      <div class="panel-head">
+        <h2><span class="step">01</span> 문구 입력</h2>
+        <button type="button" class="text-btn" id="clearBtn">지우기</button>
+      </div>
+
+      <fieldset class="field">
+        <legend>제품 유형</legend>
+        <div class="chips" id="catChips" role="radiogroup" aria-label="제품 유형">
+          <button type="button" class="chip is-on" data-cat="food" role="radio" aria-checked="true">
+            <span>식품·건강기능식품</span><small>일반식품·건기식·축산물</small>
+          </button>
+          <button type="button" class="chip" data-cat="beauty" role="radio" aria-checked="false">
+            <span>화장품·뷰티</span><small>스킨·색조·두피·구강</small>
+          </button>
+          <button type="button" class="chip" data-cat="device" role="radio" aria-checked="false">
+            <span>의료기기·생활용품</span><small>마사지기·가전·침구</small>
+          </button>
+          <button type="button" class="chip" data-cat="all" role="radio" aria-checked="false">
+            <span>전체 기준</span><small>유형이 애매할 때</small>
+          </button>
+        </div>
+      </fieldset>
+
+      <fieldset class="field field-sub" id="hfsField">
+        <legend>식품 세부 유형</legend>
+        <div class="chips chips-sm" id="hfsChips" role="radiogroup" aria-label="식품 세부 유형">
+          <button type="button" class="chip chip-sm is-on" data-hfs="false" role="radio" aria-checked="true">일반식품</button>
+          <button type="button" class="chip chip-sm" data-hfs="true" role="radio" aria-checked="false">건강기능식품</button>
+        </div>
+      </fieldset>
+
+      <div class="editor">
+        <label class="sr-only" for="copyInput">상세페이지 문구</label>
+        <textarea id="copyInput" spellcheck="false" maxlength="20000"
+          placeholder="상세페이지 본문, 광고 카피, 썸네일 문구를 그대로 붙여넣으세요.
+
+예)
+피부과 원장이 추천하는 재생 크림
+아토피와 여드름을 치료하고, 3일 만에 피부가 달라집니다"></textarea>
+        <div class="editor-foot">
+          <span id="charCount">0자</span>
+          <span class="dot">·</span>
+          <span>붙여넣으면 자동으로 검사됩니다</span>
+        </div>
+      </div>
+
+      <div class="sample-row">
+        <span class="sample-label">예시로 확인</span>
+        <button type="button" class="sample" data-sample="food">식품 상세페이지</button>
+        <button type="button" class="sample" data-sample="beauty">화장품 상세페이지</button>
+        <button type="button" class="sample" data-sample="ai">AI 전문가 광고</button>
+      </div>
+
+      <div class="privacy">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2 3.5 4.6v5.1c0 4 2.7 7.3 6.5 8.3 3.8-1 6.5-4.3 6.5-8.3V4.6L10 2Z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        입력한 문구는 브라우저 안에서만 검사되고 어디에도 저장·전송되지 않습니다.
+      </div>
+    </div>
+
+    <!-- 결과 -->
+    <div class="panel result-panel" id="resultPanel" aria-live="polite">
+      <div class="panel-head">
+        <h2><span class="step">02</span> 점검 결과</h2>
+        <div class="result-tools" id="resultTools" hidden>
+          <button type="button" class="text-btn" id="copyAllBtn">결과 복사</button>
+          <button type="button" class="text-btn" id="printBtn">인쇄·PDF</button>
+        </div>
+      </div>
+
+      <div id="emptyState" class="empty">
+        <div class="empty-graph">
+          <div class="eg-row"><i class="eg eg-risk"></i><span>“항암 효과” · “아토피 치료”</span><b>위험</b></div>
+          <div class="eg-row"><i class="eg eg-warn"></i><span>“국내 최초” · “부작용 없음”</span><b>주의</b></div>
+          <div class="eg-row"><i class="eg eg-ok"></i><span>“피부 턴오버 주기 관리”</span><b>대체</b></div>
+        </div>
+        <p class="empty-title">왼쪽에 문구를 붙여넣으세요.</p>
+        <p class="empty-desc">유형을 고르면 그 카테고리 규정만 골라 검사합니다. 결과는 본문 위치 표시, 위반 사유, 대체 문구 순서로 나옵니다.</p>
+        <ul class="empty-stats">
+          <li><b id="statRules">0</b><span>검사 규칙</span></li>
+          <li><b id="statCats">4</b><span>제품 유형</span></li>
+          <li><b>0</b><span>전송·저장</span></li>
+        </ul>
+      </div>
+
+      <div id="resultBody" hidden></div>
+    </div>
+  </section>
+
+  <!-- 검사 기준 -->
+  <section class="criteria wrap" id="criteria">
+    <div class="sec-head">
+      <h2>무엇을 보고 있나</h2>
+      <p>법령 조문과 식약처 가이드라인을 규칙으로 옮겼습니다. 단어 하나가 아니라 문맥과 조합을 함께 봅니다.</p>
+    </div>
+    <div class="crit-grid" id="critGrid"></div>
+    <div class="crit-note">
+      <h3>최근 반영</h3>
+      <ul>
+        <li><b>2026.11.27</b> 식품표시광고법·약사법·화장품법 시행규칙 — AI로 만든 실제와 구분하기 어려운 가상 인물이 의사·약사·교수 등 전문가로서 제품을 보증·추천하는 것으로 오인하게 하는 광고 금지. 식품 1차 위반 시 영업정지 15일, 화장품은 품목 광고업무정지 2개월부터.</li>
+        <li><b>2026.12.01</b> 식약처 화장품 부당광고 점검 — 코막힘·비염·두통·감기 초기 증상 완화 표방 127건 적발. 해당 표현을 별도 규칙으로 추가.</li>
+        <li><b>2026.12.10</b> 의료기기법 시행규칙 — 가상 전문가 추천 광고에 1차 판매정지 15일부터 적용.</li>
+      </ul>
+      <p class="disc">
+        본 도구는 참고용 자가진단이며 법률 자문이나 공식 심의를 대체하지 않습니다. 최종 판단은 관련 법령과
+        식약처 가이드라인, 필요 시 전문가 검토를 거쳐 주세요. 규칙에 없는 표현도 광고 전체의 인상에 따라
+        문제가 될 수 있습니다.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <span class="foot-brand">서울스코프</span>
+      <p>상세페이지 기획·카피·디자인. 문구 진단부터 본제작까지.</p>
+    </div>
+    <div class="foot-links">
+      <a href="../">홈</a>
+      <a href="../renewal/">리뉴얼 사례</a>
+      <a href="https://kmong.com/gig/898294" target="_blank" rel="noopener">크몽에서 의뢰</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.common.js?v=20261211a"></script>
+<script src="data.food.js?v=20261211a"></script>
+<script src="data.beauty.js?v=20261211a"></script>
+<script src="data.device.js?v=20261211a"></script>
+<script src="data.ai.js?v=20261211a"></script>
+<script src="engine.js?v=20261211a"></script>
+<script src="app.js?v=20261211a"></script>
+</body>
+</html>
