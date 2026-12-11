@@ -90,7 +90,7 @@ textarea { font: inherit; }
 .nav-cta:hover { background: var(--slate); color: #fff; }
 
 /* ── 히어로 ──────────────────────────────────────── */
-.hero { padding: 54px 0 34px; }
+.hero { padding-top: 54px; padding-bottom: 34px; }
 .hero-top { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
 .eyebrow {
   font-size: 11.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
@@ -417,7 +417,7 @@ textarea { font: inherit; }
 .cta-note { margin-top: 11px; font-size: 11px; color: #97a3b3; line-height: 1.6; }
 
 /* ── 검사 기준 ──────────────────────────────────── */
-.criteria { padding: 64px 0 20px; border-top: 1px solid var(--line); margin-top: 34px; }
+.criteria { padding-top: 64px; padding-bottom: 20px; border-top: 1px solid var(--line); margin-top: 34px; }
 .sec-head h2 { font-size: clamp(21px, 2.6vw, 26px); font-weight: 800; letter-spacing: -0.035em; }
 .sec-head p { margin-top: 8px; max-width: 68ch; font-size: 14px; line-height: 1.8; color: var(--muted); }
 .crit-grid {
@@ -471,7 +471,7 @@ textarea { font: inherit; }
 }
 @media (max-width: 720px) {
   .wrap { padding: 0 16px; }
-  .hero { padding: 34px 0 24px; }
+  .hero { padding-top: 30px; padding-bottom: 22px; }
   .hero h1 { font-size: 25px; line-height: 1.34; }
   .lede { font-size: 14px; }
   .meta-row li { font-size: 11.5px; padding: 5px 9px; }
