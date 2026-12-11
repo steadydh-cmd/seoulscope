@@ -232,8 +232,9 @@
       return '<article class="finding" id="card-' + f.id + '" data-fid="' + f.id + '">' +
         '<span class="f-sev sev-' + f.sev + '">' + (f.sev === 'risk' ? '위험' : '주의') + '</span>' +
         '<div class="f-main">' +
-          '<h4 class="f-title">' + esc(f.rule.t) + '<span class="f-law">' + esc(f.rule.law || '') + '</span>' +
-            '<button type="button" class="f-loc" data-goto="' + f.id + '">본문 보기</button></h4>' +
+          '<h4 class="f-title">' + esc(f.rule.t) + '</h4>' +
+          '<div class="f-meta"><span class="f-law">' + esc(f.rule.law || '') + '</span>' +
+            '<button type="button" class="f-loc" data-goto="' + f.id + '">본문 보기</button></div>' +
           '<p class="f-quote"><q>' + esc(quote) + '</q>' + more + '</p>' +
           '<p class="f-why">' + esc(f.rule.why) + '</p>' +
           '<div class="f-alt"><b>대체 표현</b>' + esc(f.rule.alt) +
