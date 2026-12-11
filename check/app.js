@@ -434,5 +434,15 @@
 
   bindResultEvents();
   renderCriteria();
+
+  /* 예시 링크: ?sample=food | beauty | ai */
+  try {
+    var sp = new URLSearchParams(location.search).get('sample');
+    if (sp && SAMPLES[sp]) {
+      input.value = SAMPLES[sp];
+      setCat(sp === 'ai' ? 'beauty' : sp);
+      run();
+    }
+  } catch (e) {}
   $('statRules').textContent = countRules(state.cat, state.hfs).toLocaleString('ko-KR');
 })();
