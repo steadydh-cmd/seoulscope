@@ -114,9 +114,36 @@
       ruleIndex++;
     }
 
+    /* 중복 정리: 같은 구간을 공통 규칙과 카테고리 규칙이 동시에 잡으면 카테고리 규칙만 남김이 */
+    findings.sort(function (a, b) {
+      var rank = function (f) { return f.rule.cat === 'all' ? 2 : (f.rule.cat === 'ai' ? 1 : 0); };
+      return rank(a) - rank(b);
+    });
+    var keepRanges = [];
+    var kept = [];
+    findings.forEach(function (f) {
+      var covered = f.ranges.every(function (rg) {
+        for (var i = 0; i < keepRanges.length; i++) {
+          if (keepRanges[i].start <= rg.start && keepRanges[i].end >= rg.end) return true;
+        }
+        return false;
+      });
+      if (covered && f.rule.cat === 'all') return;
+      kept.push(f);
+      f.ranges.forEach(function (rg) { keepRanges.push({ start: rg.start, end: rg.end }); });
+    });
+    findings = kept;
+
     findings.sort(function (a, b) {
       if (a.sev !== b.sev) return a.sev === 'risk' ? -1 : 1;
       return a.ranges[0].start - b.ranges[0].start;
+    });
+
+    allRanges = [];
+    findings.forEach(function (f) {
+      f.ranges.forEach(function (rg) {
+        allRanges.push({ start: rg.start, end: rg.end, sev: f.sev, fid: f.id });
+      });
     });
 
     allRanges.sort(function (a, b) {
