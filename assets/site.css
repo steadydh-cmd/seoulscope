@@ -643,3 +643,16 @@
   .price-sb { margin-top: 48px; }
   .price-grid--3 { grid-template-columns: 1fr; }
 }
+
+/* ---- 2026.12 new six ---- */
+.pf-sec { padding-top: 88px; }
+.pf-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.pf-grid .work-card .ph { aspect-ratio: 1 / 1; }
+@media (max-width: 900px) {
+  .pf-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .pf-sec { padding-top: 64px; }
+}
+@media (max-width: 600px) {
+  .pf-grid { grid-template-columns: 1fr; }
+  .pf-grid .work-card .ph { aspect-ratio: 1 / 1; }
+}
